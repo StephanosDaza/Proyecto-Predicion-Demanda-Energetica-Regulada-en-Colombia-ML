@@ -1,0 +1,10 @@
+# Entorno virtual
+env_energia/
+
+# Archivos temporales de Jupyter y Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Archivos del sistema operativo (por si acaso)
+.DS_Store
